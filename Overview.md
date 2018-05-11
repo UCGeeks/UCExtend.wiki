@@ -47,6 +47,7 @@ XML Settings File - %LOCALAPPDATA%\Andrew Morpeth\Customer Support Tool\Settings
 
 ## Settings Menu
 Some settings can also be accessed from application settings by right clicking the task tray icon and selecting “Settings”:
+
 ![UCExtend Settings Menu](http://ucgeek.net/wp-content/uploads/2015/05/1110.png)
 
 ## Logs
