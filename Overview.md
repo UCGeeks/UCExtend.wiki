@@ -12,12 +12,12 @@ v1.5.25 - latest published
 [Download is here](https://gallery.technet.microsoft.com/UC-Extend-Extending-the-UC-4ac8f42c)
 
 ## Presence Switcher
-The first 5 time of day options are processed from the top down, with the last enabled and active time period being of higher precedence i.e if 2 time periods overlap and are both enabled, the one lower down the list take precedence. The application will only attempt to set presence once per day, sign-in, or when settings are updated. We figured it would annoy people if the application where to override user-initiated presence change, however we am considering a “force presence” option.
+The first 5 time of day options are processed from the top down, with the last enabled and active time period being of higher precedence i.e if 2 time periods overlap and are both enabled, the one lower down the list take precedence. The application will only attempt to set presence once per day, sign-in, or when settings are updated. We figured it would annoy people if the application where to override user-initiated presence change, however we are considering a “force presence” option.
 
 "Set Me As" options are processed in addition to the above mentioned settings and will always override the time of day settings for the period they are active. Currently both of these options revert presence back to “Available” when the conditions are no longer met and nothing else is active, however the plan is to cache the previous state.
 
 Ignore the Unanswered Calls stuff for now, but you get where that might go 🙂
-image::http://ucgeek.net/wp-content/uploads/2015/05/120.png[UCExtend Settings]
+![UCExtend Settings](http://ucgeek.net/wp-content/uploads/2015/05/120.png)
 
 ## Registry Monitor
 Registry Monitor monitors a specified registry item, and when it changes enforces a set value.
