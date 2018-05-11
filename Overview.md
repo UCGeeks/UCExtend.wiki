@@ -42,10 +42,10 @@ The Lync 2013 installation files are located in the same directory as the instal
 ## Using UC Extend
 On first run if the settings.xml file does not already exist, it will be automatically created. Currently only the Presense Switcher settings are avaliable from the application settings, all other settings need to be managed from the settings.xml file. Program images and icons can also be customised by overwriting the defaults with ones of the same size and type. Images are located in the program images directory.
 
-XML Settings File%LOCALAPPDATA%Andrew MorpethCustomer Support ToolSettings.xml
+XML Settings File - %LOCALAPPDATA%\Andrew Morpeth\Customer Support Tool\Settings.xml
 ![UCExtend Settings File](http://ucgeek.net/wp-content/uploads/2015/05/LyncSupportTool_Xml1-1024x501.png)
 
-Settings Menu## 
+## Settings Menu
 Some settings can also be accessed from application settings by right clicking the task tray icon and selecting “Settings”:
 ![UCExtend Settings Menu](http://ucgeek.net/wp-content/uploads/2015/05/1110.png)
 
@@ -62,17 +62,17 @@ Logging is currently VERY limited but you may find something helpful to troubles
 * Run at Windows start up currently requires that the app runs as admin, this is problematic in newer versions of Windows that are more secure. I am close to releasing a version that stores application settings in the users AppData folder to alleviate the problem, and allow it to start. This initial fix will not help where Lync custom menus or registry watchers that access the LocalMachine registry hive are in use, but will hopefully be resolved in a later release
 
 ## Known Issues
-## Set Me As options revert presence to “Available” when conditions are no longer met, this will be resolved in a later build
-## Settings and input data validation requires further work
-## Feature Requests
-## Multi-language support
-## Centralised management of application config
-## Managed content delivery, initially for the purpose of training
-## Presence override mode
-## Build out separate app which only includes presence switching function?
-## Add custom presence states to drop down list
-## Improve logging
-## Separate user and application settings
-## Option to set DND during phone call
+* Set Me As options revert presence to “Available” when conditions are no longer met, this will be resolved in a later build
+* Settings and input data validation requires further work
+* Feature Requests
+* Multi-language support
+* Centralised management of application config
+* Managed content delivery, initially for the purpose of training
+* Presence override mode
+* Build out separate app which only includes presence switching function?
+* Add custom presence states to drop down list
+* Improve logging
+* Separate user and application settings
+* Option to set DND during phone call
 
 
