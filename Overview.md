@@ -26,10 +26,10 @@ Registry Monitor monitors a specified registry item, and when it changes enforce
 The Customer Support function allows you to add quick launch items to the task tray launcher, and provides a “Contact Support” pop up so your customers can easily get in touch.
 
 ## Quick launch:
-image::http://ucgeek.net/wp-content/uploads/2015/05/LyncSupportTool_Menu1.png[UCExtend Quick Launch]
+![UCExtend Quick Launch](http://ucgeek.net/wp-content/uploads/2015/05/LyncSupportTool_Menu1.png)
 
 ## Support Contact popup:
-![UCExtend Support Contact Popup] (http://ucgeek.net/wp-content/uploads/2015/05/LyncSupportTool_LyncMenu31-1024x780.png)
+![UCExtend Support Contact Popup](http://ucgeek.net/wp-content/uploads/2015/05/LyncSupportTool_LyncMenu31-1024x780.png)
 
 ## UC Client Custom Menus
 Easily add custom menu items to the Lync or Skype for Business client. Custom menu items can launch web pages or applications. The default application settings add a menu to open the Presence Switcher settings:
@@ -43,11 +43,11 @@ The Lync 2013 installation files are located in the same directory as the instal
 On first run if the settings.xml file does not already exist, it will be automatically created. Currently only the Presense Switcher settings are avaliable from the application settings, all other settings need to be managed from the settings.xml file. Program images and icons can also be customised by overwriting the defaults with ones of the same size and type. Images are located in the program images directory.
 
 XML Settings File%LOCALAPPDATA%Andrew MorpethCustomer Support ToolSettings.xml
-![UCExtend Settings File] (http://ucgeek.net/wp-content/uploads/2015/05/LyncSupportTool_Xml1-1024x501.png)
+![UCExtend Settings File](http://ucgeek.net/wp-content/uploads/2015/05/LyncSupportTool_Xml1-1024x501.png)
 
 Settings Menu## 
 Some settings can also be accessed from application settings by right clicking the task tray icon and selecting “Settings”:
-![UCExtend Settings Menu] (http://ucgeek.net/wp-content/uploads/2015/05/1110.png)
+![UCExtend Settings Menu](http://ucgeek.net/wp-content/uploads/2015/05/1110.png)
 
 ## Logs
 Logging is currently VERY limited but you may find something helpful to troubleshoot issues if luck is on your side 🙂
